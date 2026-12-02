@@ -1,0 +1,10 @@
+{
+  "name": "real-time-systems-notes-and-code",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Topic-wise theory notes and runnable Node.js v22+ implementations for Real-Time Systems.",
+  "dependencies": {
+    "ws": "^8.23.1"
+  }
+}
